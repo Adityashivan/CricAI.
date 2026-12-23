@@ -1,0 +1,42 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# API keys and secrets
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local and unnecessary files
+*.log
+ipl_male_csv2.zip
+README.txt
+SEBI-A.pdf
+
+# Old experimental files
+models/
+src/
+test_gemini.py
+
+# Original dataset archive
+ipl_male_csv2.zip
+
+# Old experimental files
+models/
+src/
+test_gemini.py
+
+# Keep only the main IPL dataset
+data/*
+!data/all_matches.csv
+
+git status
